@@ -205,7 +205,7 @@
                             </div>
                         </div>
                         <div id="user-daily-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">
-                            ðŸ˜‡ Polmoni d'Acciaio
+                            😇 Polmoni d'Acciaio
                         </div>
                     </div>
 
@@ -389,7 +389,7 @@
                         <span>Tabellone del Corso (Tutti e 7)</span>
                     </h2>
                     <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
-                        Riepilogo in diretta per il giorno selezionato â€¢ Ordinato dal piÃ¹ virtuoso!
+                        Riepilogo in diretta per il giorno selezionato • Ordinato dal più virtuoso!
                     </p>
                 </div>
                 <div class="flex items-center gap-2 bg-slate-50 px-3 py-1.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-600">
@@ -454,13 +454,13 @@
     <footer class="bg-white border-t border-slate-200 py-5 px-4 mt-8">
         <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
             <p class="font-medium">
-                ðŸš­ <strong>Club degli Ex-Posacenere</strong> â€” Ogni sigaretta non fumata Ã¨ una vittoria (e soldi in tasca!).
+                🚭 <strong>Club degli Ex-Posacenere</strong> — Ogni sigaretta non fumata è una vittoria (e soldi in tasca!).
             </p>
             <div class="flex flex-wrap items-center gap-3">
                 <button onclick="pickAndSaveFile()" class="hover:text-slate-800 underline font-semibold">Salva su File JSON</button>
-                <span>â€¢</span>
+                <span>•</span>
                 <button onclick="openAndLoadFile()" class="hover:text-slate-800 underline font-semibold">Carica da File JSON</button>
-                <span>â€¢</span>
+                <span>•</span>
                 <button onclick="exportDataJSON()" class="hover:text-slate-800 underline font-semibold">Scarica Copia Backup</button>
                 <input id="import-json-input" type="file" accept=".json" onchange="importDataJSON(event)" class="hidden">
             </div>
@@ -477,7 +477,7 @@
                 <i data-lucide="hourglass" class="w-8 h-8"></i>
             </div>
             <h3 class="font-display text-2xl font-bold text-slate-800 leading-tight">
-                Alt! Fermo con l'accendino! ðŸ›‘
+                Alt! Fermo con l'accendino! 🛑
             </h3>
             <p id="smoke-confirm-question" class="text-sm sm:text-base text-slate-600 mt-2.5 leading-relaxed font-medium">
                 Sei ancora in tempo per rimandare l'accensione di qualche minuto?
@@ -488,10 +488,10 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-6">
                 <button onclick="handleDelaySmokeYes()" class="py-3 px-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white text-sm font-bold shadow-md shadow-emerald-500/20 transition flex items-center justify-center gap-1.5 cursor-pointer">
-                    <span>ðŸ’ª SÃ¬, aspetto ancora!</span>
+                    <span>💪 Sì, aspetto ancora!</span>
                 </button>
                 <button onclick="handleDelaySmokeNo()" class="py-3 px-4 rounded-2xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-sm font-bold transition flex items-center justify-center gap-1.5 cursor-pointer">
-                    <span>ðŸ˜®â€ðŸ’¨ No, ho giÃ  ceduto</span>
+                    <span>😮‍💨 No, ho già ceduto</span>
                 </button>
             </div>
         </div>
@@ -529,7 +529,7 @@
                 </button>
             </div>
             <p class="text-xs text-slate-500 mb-4">
-                Hai fumato prima e ti sei dimenticato di segnarla? L'onestÃ  premia i polmoni! Inserisci l'orario per il giorno selezionato:
+                Hai fumato prima e ti sei dimenticato di segnarla? L'onestà premia i polmoni! Inserisci l'orario per il giorno selezionato:
             </p>
             <div class="mb-5">
                 <label class="block text-xs font-bold text-slate-700 mb-1.5">Ora della sigaretta</label>
@@ -557,14 +557,14 @@
             
             <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
                 <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-emerald-900">
-                    <p class="font-bold mb-1">âœ… Salvataggio automatico attivo nel browser!</p>
+                    <p class="font-bold mb-1">✅ Salvataggio automatico attivo nel browser!</p>
                     <p class="text-xs">
-                        Ogni modifica ai nomi, agli orari di sveglia o alle sigarette viene salvata istantaneamente nella memoria locale del browser (<code>localStorage</code>). Riaprendo questa pagina sullo stesso dispositivo non ripartirai piÃ¹ da zero.
+                        Ogni modifica ai nomi, agli orari di sveglia o alle sigarette viene salvata istantaneamente nella memoria locale del browser (<code>localStorage</code>). Riaprendo questa pagina sullo stesso dispositivo non ripartirai più da zero.
                     </p>
                 </div>
 
                 <div class="bg-indigo-50 border border-indigo-200 rounded-2xl p-4 text-indigo-950">
-                    <p class="font-bold mb-1">ðŸ’¾ Salvataggio e Recupero su File (.json)</p>
+                    <p class="font-bold mb-1">💾 Salvataggio e Recupero su File (.json)</p>
                     <ul class="list-disc pl-5 space-y-1 text-xs mt-1">
                         <li><strong>Salva File:</strong> crea o aggiorna un file <code>.json</code> sul tuo computer/telefono. Su Chrome ed Edge, una volta collegato il file, ogni modifica successiva lo aggiorna in automatico!</li>
                         <li><strong>Carica File:</strong> quando riapri la pagina su un altro dispositivo (o dopo aver svuotato la cache), seleziona il tuo file <code>.json</code> per ripristinare subito tutti i partecipanti e lo storico.</li>
@@ -582,7 +582,7 @@
                 <div>
                     <h4 class="font-bold text-slate-800 mb-1">Condivisione con gli altri 6 partecipanti:</h4>
                     <ul class="list-disc pl-5 space-y-1 text-xs">
-                        <li>Puoi inviare il file <code>.json</code> salvato sul gruppo WhatsApp cosÃ¬ gli altri possono caricarlo con <strong>Carica File</strong>.</li>
+                        <li>Puoi inviare il file <code>.json</code> salvato sul gruppo WhatsApp così gli altri possono caricarlo con <strong>Carica File</strong>.</li>
                         <li>Se pubblichi l'HTML su Netlify Drop / GitHub Pages con Firebase configurato, la sincronizzazione avviene anche in diretta online.</li>
                     </ul>
                 </div>
@@ -620,29 +620,29 @@
         ];
 
         const IRONIC_QUOTES = [
-            "Un altro chiodo nella bara del portafoglio! ðŸ’¸",
-            "Respira profondo... ah no, troppo tardi! ðŸ˜…",
-            "Dai che la prossima la salti a piÃ¨ pari! ðŸ’ª",
-            "I tuoi polmoni hanno appena mandato un'email di protesta. ðŸ«",
-            "Annotata! Ora fai partire il cronometro per il nuovo record! â±ï¸",
-            "Nessun dramma: anche i migliori cadono, l'importante Ã¨ non accenderne un'altra subito!",
-            "La scimmia ha vinto questa battaglia, ma la guerra Ã¨ tua! ðŸ¦",
-            "Pensa a quanto sarÃ  buono il caffÃ¨ SENZA questa tra qualche settimana! â˜•"
+            "Un altro chiodo nella bara del portafoglio! 💸",
+            "Respira profondo... ah no, troppo tardi! 😅",
+            "Dai che la prossima la salti a piè pari! 💪",
+            "I tuoi polmoni hanno appena mandato un'email di protesta. 🫁",
+            "Annotata! Ora fai partire il cronometro per il nuovo record! ⏱️",
+            "Nessun dramma: anche i migliori cadono, l'importante è non accenderne un'altra subito!",
+            "La scimmia ha vinto questa battaglia, ma la guerra è tua! 🦍",
+            "Pensa a quanto sarà buono il caffè SENZA questa tra qualche settimana! ☕"
         ];
 
         const DELAY_QUESTIONS = [
             "Sei ancora in tempo per rimandare l'accensione di qualche minuto?",
-            "Fermo lÃ¬! Riesci a regalare ai tuoi polmoni ancora 5 minuti di tregua?",
+            "Fermo lì! Riesci a regalare ai tuoi polmoni ancora 5 minuti di tregua?",
             "Prima di fare click sull'accendino: proviamo a rimandarla di qualche minuto?",
             "La scimmia bussa alla porta: riesci a farla aspettare fuori ancora qualche minuto?"
         ];
 
         const DELAY_MOTIVATIONAL_QUOTES = [
-            "Grandissimo! Ogni minuto rimandato Ã¨ un gancio destro alla scimmia! Bevi un bicchiere d'acqua e respira! ðŸ’§ðŸ’ª",
-            "Eroe vero! La voglia dura solo 3-5 minuti: hai appena disinnescato la bomba! ðŸ’£ðŸ›¡ï¸",
-            "Polmoni d'acciaio attivati! Guarda l'orologio e goditi questi minuti di libertÃ  pura! â±ï¸ðŸŒŸ",
-            "Che carattere! Rimandare adesso vale doppio: il posacenere resta a bocca asciutta! ðŸ†ðŸš­",
-            "Spettacolo! Fai due passi o sgranocchia qualcosa: tra 5 minuti ti sarai giÃ  dimenticato di lei! ðŸš€ðŸ˜Ž"
+            "Grandissimo! Ogni minuto rimandato è un gancio destro alla scimmia! Bevi un bicchiere d'acqua e respira! 💧💪",
+            "Eroe vero! La voglia dura solo 3-5 minuti: hai appena disinnescato la bomba! 💣🛡️",
+            "Polmoni d'acciaio attivati! Guarda l'orologio e goditi questi minuti di libertà pura! ⏱️🌟",
+            "Che carattere! Rimandare adesso vale doppio: il posacenere resta a bocca asciutta! 🏆🚭",
+            "Spettacolo! Fai due passi o sgranocchia qualcosa: tra 5 minuti ti sarai già dimenticato di lei! 🚀😎"
         ];
 
         // Stato in memoria
@@ -805,7 +805,7 @@
                     updateLinkedFileUI();
                     setSyncStatus('online', `Salvato nel file ${activeFileHandle.name}`);
                     showToast(
-                        `ðŸ’¾ File salvato: ${activeFileHandle.name}`,
+                        `💾 File salvato: ${activeFileHandle.name}`,
                         'I prossimi aggiornamenti verranno scritti automaticamente su questo file!',
                         'emerald'
                     );
@@ -838,7 +838,7 @@
                     updateLinkedFileUI();
                     setSyncStatus('online', `Dati caricati da ${file.name}`);
                     showToast(
-                        `ðŸ“‚ File caricato: ${file.name}`,
+                        `📂 File caricato: ${file.name}`,
                         'Partecipanti e storico recuperati con successo!',
                         'emerald'
                     );
@@ -873,7 +873,7 @@
                 osc.start();
                 osc.stop(ctx.currentTime + 0.45);
             } catch (e) {
-                // Ignora se l'autoplay audio non Ã¨ ancora sbloccato
+                // Ignora se l'autoplay audio non è ancora sbloccato
             }
         }
 
@@ -912,11 +912,11 @@
                 const permMsg = ('Notification' in window && Notification.permission === 'denied')
                     ? "Notifiche di sistema bloccate dal browser: riceverai comunque banner e suono in questa pagina."
                     : "Riceverai un avviso sonoro e visivo quando un altro partecipante cede!";
-                showToast("ðŸ”” Notifiche di gruppo attivate!", permMsg, 'amber');
+                showToast("🔔 Notifiche di gruppo attivate!", permMsg, 'amber');
             } else {
                 notificationsEnabled = false;
                 localStorage.setItem('ex_posacenere_notif_enabled', 'false');
-                showToast("ðŸ”• Notifiche di gruppo disattivate", "Puoi riattivarle in qualsiasi momento dalla barra in alto.", 'emerald');
+                showToast("🔕 Notifiche di gruppo disattivate", "Puoi riattivarle in qualsiasi momento dalla barra in alto.", 'emerald');
             }
             updateNotificationToggleUI();
         };
@@ -950,8 +950,8 @@
             if (evt.userId === selectedUserId) return;
             if (!notificationsEnabled) return;
 
-            const title = `ðŸš¨ ${evt.userName} ha ceduto! (+1)`;
-            const body = `Ore ${evt.time} (${formatDateIT(evt.date)}) â€¢ Totale giornata: ${evt.dailyCount} ${evt.dailyCount === 1 ? 'sigaretta' : 'sigarette'}.`;
+            const title = `🚨 ${evt.userName} ha ceduto! (+1)`;
+            const body = `Ore ${evt.time} (${formatDateIT(evt.date)}) • Totale giornata: ${evt.dailyCount} ${evt.dailyCount === 1 ? 'sigaretta' : 'sigarette'}.`;
 
             playNotificationChime();
             showToast(title, body, 'amber');
@@ -969,7 +969,7 @@
         }
 
         window.shareToWhatsApp = function(userName, timeStr, dateStr, dailyCount) {
-            const text = `ðŸš¬ *Club Ex-Posacenere*: ${userName} ha ceduto alle ${timeStr} (${formatDateIT(dateStr)})! Oggi siamo a quota ${dailyCount} ${dailyCount === 1 ? 'sigaretta' : 'sigarette'}. Forza ragazzi! ðŸ’ª`;
+            const text = `🚬 *Club Ex-Posacenere*: ${userName} ha ceduto alle ${timeStr} (${formatDateIT(dateStr)})! Oggi siamo a quota ${dailyCount} ${dailyCount === 1 ? 'sigaretta' : 'sigarette'}. Forza ragazzi! 💪`;
             const url = `https://wa.me/?text=${encodeURIComponent(text)}`;
             window.open(url, '_blank', 'noopener,noreferrer');
         };
@@ -1249,7 +1249,7 @@
             const randomMotivation = DELAY_MOTIVATIONAL_QUOTES[Math.floor(Math.random() * DELAY_MOTIVATIONAL_QUOTES.length)];
             playNotificationChime();
             showToast(
-                `ðŸ† Grande ${user ? user.name : 'Campione'}! Sigaretta rimandata!`,
+                `🏆 Grande ${user ? user.name : 'Campione'}! Sigaretta rimandata!`,
                 randomMotivation,
                 'emerald'
             );
@@ -1317,7 +1317,7 @@
             }
 
             showToast(
-                `ðŸš¬ +1 per ${user.name} (${timeStr})`,
+                `🚬 +1 per ${user.name} (${timeStr})`,
                 randomQuote,
                 'rose',
                 {
@@ -1360,8 +1360,8 @@
 
             closeModal('manual-smoke-modal');
             showToast(
-                `ðŸ•’ Sigaretta delle ${timeVal} registrata`,
-                "OnestÃ  apprezzata! Ora riparti a testa alta.",
+                `🕒 Sigaretta delle ${timeVal} registrata`,
+                "Onestà apprezzata! Ora riparti a testa alta.",
                 'amber',
                 {
                     label: 'Avvisa su WhatsApp',
@@ -1376,7 +1376,7 @@
             const log = getUserDayLog(selectedDate, selectedUserId);
             if (log.smokes.length === 0) return;
             const removed = log.smokes.pop();
-            showToast(`â†©ï¸ Rimossa sigaretta delle ${removed}`, "Falso allarme! I tuoi polmoni ringraziano.", 'emerald');
+            showToast(`↩️ Rimossa sigaretta delle ${removed}`, "Falso allarme! I tuoi polmoni ringraziano.", 'emerald');
             renderAll();
             persistAllState();
         };
@@ -1385,7 +1385,7 @@
             const log = getUserDayLog(selectedDate, selectedUserId);
             log.smokes.sort();
             const removed = log.smokes.splice(index, 1);
-            showToast(`ðŸ—‘ï¸ Rimossa voce delle ${removed[0]}`, "Aggiornato!", 'emerald');
+            showToast(`🗑️ Rimossa voce delle ${removed[0]}`, "Aggiornato!", 'emerald');
             renderAll();
             persistAllState();
         };
@@ -1402,7 +1402,7 @@
             const nowStr = getCurrentTimeStr();
             document.getElementById('wake-time-input').value = nowStr;
             saveWakeTime(nowStr);
-            showToast(`â˜€ï¸ Buongiorno! Sveglia alle ${nowStr}`, "Vediamo quanto resisti prima del caffÃ¨/sigaretta!", 'amber');
+            showToast(`☀️ Buongiorno! Sveglia alle ${nowStr}`, "Vediamo quanto resisti prima del caffè/sigaretta!", 'amber');
         };
 
         window.changeDay = function(delta) {
@@ -1436,7 +1436,7 @@
                 }
             });
             closeModal('names-modal');
-            showToast("âœ… Nomi aggiornati e salvati!", "La squadra dei 7 eroi Ã¨ pronta.", 'emerald');
+            showToast("✅ Nomi aggiornati e salvati!", "La squadra dei 7 eroi è pronta.", 'emerald');
             renderAll();
             persistAllState();
         };
@@ -1517,16 +1517,16 @@
 
             const badge = document.getElementById('user-daily-badge');
             if (stats.count === 0) {
-                badge.textContent = "ðŸ˜‡ Polmoni d'Acciaio";
+                badge.textContent = "😇 Polmoni d'Acciaio";
                 badge.className = "px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800";
             } else if (stats.count <= 3) {
-                badge.textContent = "ðŸ›¡ï¸ Resistenza Eroica";
+                badge.textContent = "🛡️ Resistenza Eroica";
                 badge.className = "px-3 py-1 rounded-full text-xs font-bold bg-sky-100 text-sky-800";
             } else if (stats.count <= 8) {
-                badge.textContent = "âš ï¸ Zona Turbolenza";
+                badge.textContent = "⚠️ Zona Turbolenza";
                 badge.className = "px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800";
             } else {
-                badge.textContent = "ðŸš’ Chiamate i Pompieri!";
+                badge.textContent = "🚒 Chiamate i Pompieri!";
                 badge.className = "px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800";
             }
 
@@ -1536,11 +1536,11 @@
             document.getElementById('user-today-count-pill').textContent = `${stats.count} ${stats.count === 1 ? 'sigaretta' : 'sigarette'}`;
             const smokesList = document.getElementById('user-smokes-list');
             if (stats.count === 0) {
-                smokesList.innerHTML = `<span class="text-xs text-emerald-600 font-medium italic">Nessuna sigaretta registrata. Continua cosÃ¬! ðŸŽ‰</span>`;
+                smokesList.innerHTML = `<span class="text-xs text-emerald-600 font-medium italic">Nessuna sigaretta registrata. Continua così! 🎉</span>`;
             } else {
                 smokesList.innerHTML = stats.sortedSmokes.map((t, i) => `
                     <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold">
-                        <span>ðŸš¬ ${t}</span>
+                        <span>🚬 ${t}</span>
                         <button onclick="removeSpecificSmoke(${i})" class="hover:text-rose-950 ml-0.5" title="Elimina questo orario">&times;</button>
                     </span>
                 `).join('');
@@ -1656,10 +1656,10 @@
                 const { participant, originalIndex, stats } = row;
                 const isSelected = participant.id === selectedUserId;
 
-                let medal = `<span class="text-xs font-bold text-slate-400 w-5 text-center">${rank + 1}Â°</span>`;
-                if (rank === 0) medal = `<span class="text-base" title="Primo posto oggi!">ðŸ¥‡</span>`;
-                else if (rank === 1) medal = `<span class="text-base" title="Secondo posto">ðŸ¥ˆ</span>`;
-                else if (rank === 2) medal = `<span class="text-base" title="Terzo posto">ðŸ¥‰</span>`;
+                let medal = `<span class="text-xs font-bold text-slate-400 w-5 text-center">${rank + 1}°</span>`;
+                if (rank === 0) medal = `<span class="text-base" title="Primo posto oggi!">🥇</span>`;
+                else if (rank === 1) medal = `<span class="text-base" title="Secondo posto">🥈</span>`;
+                else if (rank === 2) medal = `<span class="text-base" title="Terzo posto">🥉</span>`;
 
                 return `
                     <tr onclick="selectUser('${participant.id}')" class="cursor-pointer transition ${
@@ -1682,7 +1682,7 @@
                                         ? 'bg-amber-100 text-amber-800'
                                         : 'bg-rose-100 text-rose-700'
                             }">
-                                ${stats.count === 0 ? '0 ðŸŒŸ' : stats.count}
+                                ${stats.count === 0 ? '0 🌟' : stats.count}
                             </span>
                         </td>
                         <td class="py-3 px-3 text-center font-medium text-slate-600 text-xs sm:text-sm">
@@ -1861,7 +1861,7 @@
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 btn.className = 'mt-2.5 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition';
-                btn.textContent = `ðŸ“² ${action.label}`;
+                btn.textContent = `📲 ${action.label}`;
                 btn.onclick = () => {
                     action.onClick();
                     toast.remove();
@@ -1885,7 +1885,7 @@
             a.download = `club-ex-posacenere-backup-${getTodayStr()}.json`;
             a.click();
             URL.revokeObjectURL(url);
-            showToast("ðŸ’¾ Backup scaricato!", "Conserva il file JSON al sicuro.", 'emerald');
+            showToast("💾 Backup scaricato!", "Conserva il file JSON al sicuro.", 'emerald');
         };
 
         window.importDataJSON = function(event) {
@@ -1897,9 +1897,9 @@
                     const imported = JSON.parse(e.target.result);
                     applyImportedState(imported);
                     setSyncStatus('online', `Dati caricati da ${file.name}`);
-                    showToast("ðŸ“¥ Dati importati con successo!", "Tabellone aggiornato e salvato nel browser.", 'emerald');
+                    showToast("📥 Dati importati con successo!", "Tabellone aggiornato e salvato nel browser.", 'emerald');
                 } catch (err) {
-                    showToast("âŒ File non valido", "Assicurati di selezionare un backup JSON valido.", 'rose');
+                    showToast("❌ File non valido", "Assicurati di selezionare un backup JSON valido.", 'rose');
                 }
                 event.target.value = '';
             };
@@ -1913,7 +1913,7 @@
             tempInput.select();
             document.execCommand('copy');
             document.body.removeChild(tempInput);
-            showToast("ðŸ“‹ Link copiato negli appunti!", "Incollalo nella chat dei 7 partecipanti.", 'emerald');
+            showToast("📋 Link copiato negli appunti!", "Incollalo nella chat dei 7 partecipanti.", 'emerald');
         };
 
         function escapeHtml(str) {
